@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  telegram-bot:
+    build: .
+    container_name: mikrotik-bot
+    env_file: .env
+    ports:
+      - "${PORT:-3000}:${PORT:-3000}"
+    volumes:
+      - ./logs:/usr/src/app/logs
+    restart: unless-stopped

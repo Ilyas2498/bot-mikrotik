@@ -1,0 +1,17 @@
+{
+  "name": "mikrotik-telegram-bot-webhook",
+  "version": "1.0.0",
+  "description": "MikroTik Telegram bot (webhook) with management features, multiple admin and file logging",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^4.18.2",
+    "node-telegram-bot-api": "^0.61.0",
+    "node-routeros": "^2.7.0",
+    "pino": "^8.0.0",
+    "body-parser": "^1.20.2"
+  }
+}
